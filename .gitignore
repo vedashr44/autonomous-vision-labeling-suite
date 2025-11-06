@@ -1,0 +1,19 @@
+# Ignore Python environment and build files
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Ignore YOLO training results and models
+runs/
+*.pt
+*.weights
+
+# Ignore OS/editor junk
+.DS_Store
+Thumbs.db
